@@ -1,5 +1,9 @@
 # Caspian FX Dip Buyer — dip-buy mean reversion, TP +0.25% / SL -0.20% / trailing 0.10%
 
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/mazireal/caspian-fx-dip-buyer/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/mazireal/caspian-fx-dip-buyer/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+
 ![Node](https://img.shields.io/badge/Node-22%2B-339933)
 ![Deps](https://img.shields.io/badge/dependencies-zero-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
