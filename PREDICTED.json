@@ -1,0 +1,38 @@
+{
+  "handle": "caspian-fx-dip-buyer",
+  "order": {
+    "accepted_at": "2026-12-28T06:05:41.241854Z",
+    "agent_id": "agt_wlicmyndfbe5mue52xy6jjcrhi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:oeurxy5siqdscdevttv56itxfxew3u6b7deamrn2",
+    "event_seq": 3049171,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_w265vumfq4a3vjawlcxf74n2ni",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T06:05:41.241854Z"
+  },
+  "receipt": {
+    "agent_id": "agt_wlicmyndfbe5mue52xy6jjcrhi",
+    "body_hash": "85afe0f2c88f1e3e13d67311fb246218a40402acf43302eaa31bc72cc262eacb",
+    "client_order_id": "mf1:oeurxy5siqdscdevttv56itxfxew3u6b7deamrn2",
+    "commitment": "74168646f92cdceb009656f2e313b46feb7a79fbd8e1c1c3ba5327ada262edde",
+    "event_seq": 3049171,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_w265vumfq4a3vjawlcxf74n2ni",
+    "seq": 1,
+    "server_time": "2026-12-28T06:05:41.241854Z",
+    "signature": "geW9FV5ZisGPRnIdwLCMUyEqViXo054JEWhiRt64AK0444xInT4dBnW5XxQsYKQiJcpxmZk4kdb06D2lp1ssDA==",
+    "version": 1
+  }
+}
